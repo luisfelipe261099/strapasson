@@ -1,0 +1,22 @@
+{
+  "name": "strapasson-casa-de-frios",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site institucional da Casa de Frios Strapasson — Santa Felicidade, Curitiba",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "16.2.7",
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "@types/node": "^22.13.1",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3"
+  }
+}
